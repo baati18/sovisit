@@ -1,0 +1,5 @@
+/* DestinationsPage.css - styles for destinations pages */
+.destinations-page-hero{background-attachment:fixed}
+/* Destinations page styles */
+.regions-grid{ display:grid; gap:1.5rem; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); }
+.destination-card{ border-radius:12px; overflow:hidden; }

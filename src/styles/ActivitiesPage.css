@@ -1,0 +1,4 @@
+/* Activities page basic styles */
+.activities-section{ padding:4rem 1rem; background:#fff; }
+.activities-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.25rem; max-width:1200px; margin:0 auto; }
+.activity-card{ background:#fff; padding:1rem; border-radius:12px; box-shadow:0 8px 24px rgba(2,6,23,0.06); }

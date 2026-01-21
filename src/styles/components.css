@@ -1,0 +1,14 @@
+/* Basic component styles for Header, Footer, Cards, and common UI */
+.header { background: rgba(255,255,255,0.95); position: sticky; top:0; z-index:1000; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+.navbar { display:flex; align-items:center; justify-content:space-between; padding:0.75rem 1.25rem; max-width:1200px; margin:0 auto; }
+.logo h2{ margin:0; font-size:1.25rem; display:flex; gap:0.25rem; align-items:center; }
+.nav-menu{ display:flex; gap:0.5rem; align-items:center; list-style:none; }
+.nav-item{ margin:0; }
+.btn-register, .btn-login, .btn-primary, .btn-outline { cursor:pointer; }
+.footer { background:#0f1724; color:black; padding:2rem 1rem; }
+.footer a{ color:inherit; text-decoration:none; }
+.destination-card img, .activity-page-image img, .culture-image img { width:100%; height:auto; display:block; }
+.feature-card, .activity-card, .destination-card { transition: transform .2s ease, box-shadow .2s ease; }
+.feature-card:hover, .activity-card:hover, .destination-card:hover { transform: translateY(-6px); }
+.scroll-top{ position:fixed; right:1rem; bottom:1rem; background:#3b82f6; color:white; border-radius:9999px; width:44px; height:44px; display:flex; align-items:center; justify-content:center; box-shadow:0 6px 18px rgba(59,130,246,0.25); }
+@media (max-width:800px){ .navbar{ padding:0.5rem 1rem; } .hero{ padding:6rem 1rem 4rem; } }

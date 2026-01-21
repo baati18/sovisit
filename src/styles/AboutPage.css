@@ -1,0 +1,26 @@
+/* About page basic styles */
+.about-section{ padding:4rem 1rem; background:linear-gradient(180deg,#fff,#f8fafc); }
+.team-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.25rem; max-width:1100px; margin:0 auto; }
+.team-member{ background:white; padding:1rem; border-radius:10px; box-shadow:0 8px 20px rgba(2,6,23,0.04); }
+.about-hero {
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+  color: #fff;
+}
+
+.about-somalia-section .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 80px 0;
+}
+
+.about-somalia-section h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.about-somalia-section p {
+  font-size: 18px;
+  max-width: 800px;
+  line-height: 1.7;
+}
