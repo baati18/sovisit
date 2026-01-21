@@ -1,4 +1,12 @@
+<<<<<<< HEAD
 node_modules
 dist
 .env
 .vscode
+=======
+node_modules/
+.env
+dist/
+build/
+logs/
+>>>>>>> 4df78ee29ed9e68bd6f244ee22b3f2ab2dfaec70
