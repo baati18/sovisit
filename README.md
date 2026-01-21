@@ -1,4 +1,4 @@
-# Cash Agance - Frontend (Vite + React)
+# tour - Frontend (Vite + React)
 
 ## Setup
 
